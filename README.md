@@ -1,16 +1,59 @@
-## Hi there 👋
+# 👋 Hola, soy Manuela García Soto
 
-<!--
-**manuelagarciasoto22/manuelagarciasoto22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tecnóloga en Desarrollo de Software y estudiante de Ingeniería de Software (7° semestre).
 
-Here are some ideas to get you started:
+Cuento con conocimientos en desarrollo frontend, bases de datos y metodologías ágiles. Busco crecer profesionalmente y ampliar mis conocimientos, disfrutando el proceso de generar, desarrollar y ejecutar ideas innovadoras que aporten valor en el ámbito tecnológico.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologías y herramientas
+
+**Frontend**
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+- jQuery
+- Angular
+- Figma
+
+**Backend**
+- C#
+- .NET
+- NodeJS
+
+**Bases de datos**
+- SQL
+- MySQL
+- PostgreSQL
+- MongoDB
+
+**Herramientas**
+- Git & GitHub
+- Sourcetree
+- Visual Studio Code
+- SCRUM
+
+---
+
+## 📚 Actualmente aprendiendo
+
+- JavaScript moderno (ES6+)
+- Angular
+- NodeJS
+- Buenas prácticas de desarrollo web
+
+---
+
+## 🌎 Idiomas
+
+- Español: Nativo
+- Inglés: B1 – Certificación Quick Learning
+
+---
+
+## 📫 Contacto
+
+📧 Email: manuelitagarso@gmail.com 
+📱 Celular: 3008175921
+💼 GitHub: https://github.com/manuelagarciasoto22
